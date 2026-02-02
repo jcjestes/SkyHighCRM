@@ -1,0 +1,8 @@
+{
+  "name": "SkyHighCRM",
+  "description": "The elite sales CRM for flight schools. Precision lead management, international student recruitment automation, and conversion analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
